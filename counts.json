@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "absent": 0,
+  "absent": 1,
   "late": 0,
-  "early": 0,
-  "total": 0,
-  "updatedAt": "2026-12-09T06:28:15.588Z"
+  "early": 1,
+  "total": 2,
+  "updatedAt": "2026-12-09T08:37:12.926Z"
 }
