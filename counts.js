@@ -1,1 +1,1 @@
-window.__nanchikuCounts = {"date":"2026-12-21","absent":0,"late":0,"early":0,"total":0,"updatedAt":"2026-12-21T10:10:45.047Z"};
+window.__nanchikuCounts = {"date":"2026-12-21","absent":0,"late":0,"early":0,"total":0,"updatedAt":"2026-12-21T11:02:03.163Z"};
